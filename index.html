@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Angvey OS</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Sora:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="boot">
+  <div class="logo" id="bootLogo"></div>
+  <div class="bar"><div class="bar-fill"></div></div>
+  <div class="wordmark">Angvey OS</div>
+</div>
+
+<div id="menubar">
+  <div class="left">
+    <div class="brand" id="appleMenuBtn"></div>
+    <div class="menu-item active-app" id="activeAppLabel">Finder</div>
+    <div class="menu-item" data-menu="file">File</div>
+    <div class="menu-item" data-menu="edit">Edit</div>
+    <div class="menu-item" data-menu="view">View</div>
+    <div class="menu-item" data-menu="window">Window</div>
+    <div class="menu-item" data-menu="help">Help</div>
+  </div>
+  <div class="right">
+    <div class="icon-btn" id="wifiIcon"></div>
+    <div class="icon-btn" id="volIcon"></div>
+    <div class="icon-btn" id="battIcon"></div>
+    <div class="icon-btn" id="searchIcon"></div>
+    <div class="icon-btn" id="ccIcon"></div>
+    <div id="clock">--:--</div>
+  </div>
+</div>
+
+<div id="AngveyDropdown" class="dropdown"></div>
+<div id="fileDropdown" class="dropdown"></div>
+<div id="genericDropdown" class="dropdown"></div>
+<div id="ccpanel" class="dropdown"></div>
+
+<div id="spotlight-overlay">
+  <div id="spotlight">
+    <input id="spotlightInput" placeholder="Search Angvey OS…" autocomplete="off"/>
+    <div id="spotlight-results"></div>
+  </div>
+</div>
+
+<div id="desktop">
+  <div id="wallpaper" class="wp-dusk">
+    <div class="orb o1"></div><div class="orb o2"></div><div class="orb o3"></div>
+    <div id="grain"></div>
+  </div>
+  <div class="desktop-icons" id="desktopIcons"></div>
+</div>
+
+<div id="dock-wrap"><div id="dock"></div></div>
+<div id="ctxmenu"></div>
+<div id="toast"></div>
+
+<script src="script/main.js"></script>
+</body>
+</html>
