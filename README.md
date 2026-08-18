@@ -52,6 +52,8 @@ Just open `index.html` in any modern browser.
 
 No install or build needed.
 
+terminal is case sensitive so please use lower case only
+
 ---
 
 ## Project info
